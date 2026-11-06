@@ -1,1 +1,3 @@
 A normal daily to do list where u cant remove it in front of your screen if you haven't done every single thing...
+
+any version is fine, but i like the v9 better, just choose a random one i think the v1 has the basic features while v2-v9 have random features added as i went with using it. thanks
